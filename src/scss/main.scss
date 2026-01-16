@@ -1,0 +1,54 @@
+// ==============================================
+// ElectriCast Main Stylesheet
+// ==============================================
+
+// 1. Import variables (Bootstrap overrides MUST come first)
+@import 'variables';
+
+// 2. Import Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// 3. Import custom styles
+@import 'layout';
+@import 'components';
+@import 'utilities';
+
+// ==============================================
+// Base Styles
+// ==============================================
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-family-sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+a {
+  text-decoration: none;
+  transition: $transition-fast;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+// Selection color
+::selection {
+  background-color: $primary;
+  color: $white;
+}

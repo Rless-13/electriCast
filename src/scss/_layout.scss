@@ -1,0 +1,249 @@
+// ==============================================
+// Layout Styles
+// ==============================================
+
+// Skip to content link (accessibility)
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  background: $primary;
+  color: $white;
+  padding: 0.5rem 1rem;
+  z-index: 9999;
+  transition: top 0.3s;
+
+  &:focus {
+    top: 0;
+  }
+}
+
+// Main Navigation
+.navbar {
+  padding: 1rem 0;
+  transition: $transition-base;
+
+  &.scrolled {
+    background-color: rgba($white, 0.98) !important;
+    box-shadow: $box-shadow-sm;
+  }
+
+  .navbar-brand {
+    font-weight: $font-weight-bold;
+    font-size: 1.5rem;
+    color: $primary;
+
+    span {
+      color: $accent;
+    }
+  }
+
+  .nav-link {
+    font-weight: $font-weight-medium;
+    padding: 0.5rem 1rem;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background-color: $primary;
+      transition: $transition-base;
+      transform: translateX(-50%);
+    }
+
+    &:hover::after,
+    &.active::after {
+      width: calc(100% - 2rem);
+    }
+  }
+}
+
+// Hero Sections
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+
+  &-home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, rgba($primary, 0.9) 0%, rgba($primary-light, 0.85) 100%);
+  }
+
+  &-page {
+    min-height: 40vh;
+    background: linear-gradient(135deg, $primary 0%, $primary-light 100%);
+  }
+
+  &-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  &-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: $font-weight-bold;
+    color: $white;
+    margin-bottom: 1.5rem;
+  }
+
+  &-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: rgba($white, 0.9);
+    margin-bottom: 2rem;
+    max-width: 600px;
+  }
+}
+
+// Sections
+.section {
+  padding: 5rem 0;
+
+  &-title {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: $font-weight-bold;
+    color: $dark;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  &-subtitle {
+    color: $secondary;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+  }
+
+  &-light {
+    background-color: $white;
+  }
+
+  &-dark {
+    background-color: $dark;
+    color: $white;
+
+    .section-title {
+      color: $white;
+    }
+
+    .section-subtitle {
+      color: rgba($white, 0.8);
+    }
+  }
+
+  &-primary {
+    background: linear-gradient(135deg, $primary 0%, $primary-light 100%);
+    color: $white;
+
+    .section-title {
+      color: $white;
+    }
+
+    .section-subtitle {
+      color: rgba($white, 0.9);
+    }
+  }
+}
+
+// Footer
+.footer {
+  background-color: $dark;
+  color: rgba($white, 0.8);
+  padding: 4rem 0 2rem;
+
+  &-brand {
+    font-size: 1.5rem;
+    font-weight: $font-weight-bold;
+    color: $white;
+    margin-bottom: 1rem;
+
+    span {
+      color: $accent;
+    }
+  }
+
+  &-title {
+    color: $white;
+    font-weight: $font-weight-semibold;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  &-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 0.75rem;
+    }
+
+    a {
+      color: rgba($white, 0.7);
+      text-decoration: none;
+      transition: $transition-fast;
+
+      &:hover {
+        color: $accent;
+      }
+    }
+  }
+
+  &-social {
+    display: flex;
+    gap: 1rem;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba($white, 0.1);
+      color: $white;
+      transition: $transition-base;
+
+      &:hover {
+        background-color: $primary;
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  &-bottom {
+    border-top: 1px solid rgba($white, 0.1);
+    padding-top: 2rem;
+    margin-top: 3rem;
+    text-align: center;
+    color: rgba($white, 0.6);
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: $white;
+    padding: 1rem;
+    border-radius: $border-radius;
+    margin-top: 1rem;
+    box-shadow: $box-shadow;
+  }
+
+  .hero {
+    min-height: 60vh;
+
+    &-home {
+      min-height: 80vh;
+    }
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+}

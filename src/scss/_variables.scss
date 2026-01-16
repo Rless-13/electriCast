@@ -1,0 +1,74 @@
+// ==============================================
+// ElectriCast Brand Variables
+// IMPORTANT: This file MUST be imported BEFORE Bootstrap
+// ==============================================
+
+// Brand Colors
+$primary: #1675F2;
+$primary-light: #3084F2;
+$secondary: #566873;
+$light: #F1F2F0;
+$accent: #F2E96D;
+
+// Additional Colors
+$white: #ffffff;
+$dark: #2a3439;
+$success: #28a745;
+$danger: #dc3545;
+$warning: $accent;
+
+// Typography
+$font-family-sans-serif: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Bootstrap Variable Overrides
+$body-bg: $light;
+$body-color: $secondary;
+$link-color: $primary;
+$link-hover-color: $primary-light;
+
+// Spacing
+$spacer: 1rem;
+
+// Border Radius
+$border-radius: 0.5rem;
+$border-radius-lg: 1rem;
+$border-radius-sm: 0.25rem;
+
+// Shadows
+$box-shadow: 0 0.5rem 1rem rgba($dark, 0.1);
+$box-shadow-sm: 0 0.125rem 0.25rem rgba($dark, 0.075);
+$box-shadow-lg: 0 1rem 3rem rgba($dark, 0.15);
+
+// Transitions
+$transition-base: all 0.3s ease;
+$transition-fast: all 0.15s ease;
+
+// Navbar
+$navbar-light-color: $secondary;
+$navbar-light-hover-color: $primary;
+$navbar-light-active-color: $primary;
+
+// Buttons
+$btn-padding-y: 0.75rem;
+$btn-padding-x: 1.5rem;
+$btn-font-weight: $font-weight-semibold;
+
+// Cards
+$card-border-radius: $border-radius-lg;
+$card-box-shadow: $box-shadow;
+
+// Container max widths
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1320px
+);
